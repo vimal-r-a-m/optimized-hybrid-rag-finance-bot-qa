@@ -1,0 +1,121 @@
+{
+  "set_revenue": [
+    {
+      "question": "What was the total revenue for the three months ended September 30, 2024?",
+      "gold_answer": "$25,182 million",
+      "gold_chunk_id": "TSLA_10-Q_2024_Q3.html_chunk_55"
+    },
+    {
+      "question": "What was the total revenue for the nine months ended September 30, 2024?",
+      "gold_answer": "$71,983 million",
+      "gold_chunk_id": "TSLA_10-Q_2024_Q3.html_chunk_55"
+    },
+    {
+      "question": "What was the total automotive sales revenue for the nine months ended September 30, 2024?",
+      "gold_answer": "$53,821 million",
+      "gold_chunk_id": "TSLA_10-Q_2024_Q3.html_chunk_55"
+    }
+  ],
+  "set1": [
+    {
+      "question": "What is the total compensation for Vaibhav Taneja in 2024?",
+      "gold_answer": "$139,472,935",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_41"
+    },
+    {
+      "question": "What is the total compensation for Tom Zhu in 2024?",
+      "gold_answer": "$518,250",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_41"
+    },
+    {
+      "question": "Did Tesla directors receive cash retainer payments in 2024?",
+      "gold_answer": "No, each director determined to forego all cash retainer payments in 2024.",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_20"
+    },
+    {
+      "question": "What conversion rate was used for payments earned in a foreign currency?",
+      "gold_answer": "The average of the prevailing conversion rates for the month of December 2024",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_50"
+    },
+    {
+      "question": "Since when has James Murdoch been a member of the Board?",
+      "gold_answer": "July 2017",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_10"
+    },
+    {
+      "question": "Who is the Chief Executive Officer of Lupa Systems?",
+      "gold_answer": "James Murdoch",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_10"
+    },
+    {
+      "question": "On what date did the Delaware Court reject the request to revise its decision on the 2018 CEO Performance Award?",
+      "gold_answer": "December 2, 2024",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_40"
+    },
+    {
+      "question": "When was the final judgment rescinding the 2018 CEO Performance Award entered?",
+      "gold_answer": "December 13, 2024",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_40"
+    },
+    {
+      "question": "The 2012 CEO Performance Award represented what percentage of Tesla's total shares at the time of grant?",
+      "gold_answer": "5%",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_30"
+    },
+    {
+      "question": "What was the value of cash and cash equivalents and restricted cash at the end of the period reported in the 10-Q?",
+      "gold_answer": "$12,464",
+      "gold_chunk_id": "TSLA_10-Q_2024_Q1.html_chunk_10"
+    },
+    {
+      "question": "What was the value of acquisitions of property and equipment included in liabilities?",
+      "gold_answer": "$1,431",
+      "gold_chunk_id": "TSLA_10-Q_2024_Q1.html_chunk_10"
+    },
+    {
+      "question": "What percentage of adverse change in foreign currency exchange rates did the company determine is reasonably possible?",
+      "gold_answer": "10%",
+      "gold_chunk_id": "TSLA_10-Q_2024_Q1.html_chunk_60"
+    },
+    {
+      "question": "What is the specific form type of this document?",
+      "gold_answer": "Form 10-K/A (Amendment No. 1)",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_0"
+    },
+    {
+      "question": "For which fiscal year ended is this report filed?",
+      "gold_answer": "December 31, 2024",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_0"
+    },
+    {
+      "question": "As of what date is the beneficial ownership of Tesla's common stock presented?",
+      "gold_answer": "December 31, 2024",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_60"
+    },
+    {
+      "question": "What is the Exhibit Description for Exhibit 4.7?",
+      "gold_answer": "Waiver to Fifth Amended and Restated Investors Rights Agreement",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_70"
+    },
+    {
+      "question": "What is the date of the One Hundred-and-Seventy-Fourth Supplemental Indenture?",
+      "gold_answer": "January 29, 2016",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_80"
+    },
+    {
+      "question": "What is the File No. associated with the January 29, 2016 Indenture?",
+      "gold_answer": "001-35758",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_80"
+    },
+    {
+      "question": "What role does Tom Zhu hold according to the compensation table?",
+      "gold_answer": "SVP, APAC",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_41"
+    },
+    {
+      "question": "Who is listed as the 'Technoking of Tesla'?",
+      "gold_answer": "Elon Musk",
+      "gold_chunk_id": "TSLA_10-K_2024.htm_chunk_41"
+    }
+  ]
+}
