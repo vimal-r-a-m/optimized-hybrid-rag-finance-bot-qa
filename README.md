@@ -6,7 +6,7 @@ Retrieval-Augmented Generation (RAG) system for financial document (10-K/10-Q) a
 
 ## 📖 Overview
 
-This project implements a highly optimized RAG pipeline designed to answer complex financial questions (e.g., *"What is the total compensation for Vaibhav Taneja?"*) from unstructured PDF/HTML filings. 
+This project implements a highly optimized RAG pipeline designed to answer complex financial questions (e.g., *"What is the total Revenue in Sep 2024 for 9 months?"*) from unstructured PDF/HTML filings. 
 
 Unlike standard RAG tutorials, this system tackles the **"Table Blindness"** problem—where semantic models fail to retrieve sparse data tables—by implementing a **Hybrid Search** architecture (GTE-Base + BM25). It is fully optimized to run locally on a CPU with limited memory (8-16GB RAM).
 
